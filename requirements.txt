@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+moviepy
+google-genai
+pydantic
+python-dotenv
+pillow
+numpy

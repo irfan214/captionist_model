@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Temporary Video & Output Storage
+temp_storage/
+outputs/
+*.mp4
+*.mp3
+*.ass
+*.jpg
+*.png
+
+# Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
